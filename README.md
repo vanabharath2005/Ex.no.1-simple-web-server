@@ -41,7 +41,7 @@ Stop the Spring Boot server once testing is complete.
 
 
 ## Program 
-
+```
 simple-web-server/
 ├── src/
 │   └── main/
@@ -54,7 +54,7 @@ simple-web-server/
 ├── pom.xml
 
  ### Pom.xml
-
+```
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 
@@ -93,7 +93,7 @@ simple-web-server/
 </project>
 
 ### DemoApplication.java
-
+```
 package com.example.demo;
 
 import org.springframework.boot.SpringApplication;
@@ -122,7 +122,7 @@ public class HelloController {
     }
 }
 
-
+```
 ### application.properties:
 
  server.port=8081
@@ -132,4 +132,5 @@ public class HelloController {
 
 Output:
 
+<img width="1395" height="806" alt="image" src="https://github.com/user-attachments/assets/feffa795-22d2-4b57-836a-88282a5bb8d6" />
 
